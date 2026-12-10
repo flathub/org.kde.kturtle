@@ -22,8 +22,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kturtle-26.08.3.tar.xz",
-                    "sha256": "be6d4b8b032a751bf468a8d5c436f51c2137067f25fb2f3d2ecfe8d415db3abc",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kturtle-26.12.0.tar.xz",
+                    "sha256": "4cc3cac867ecdadfa65170fcfe0fa4df81a535e267babee89dc609821543320d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
